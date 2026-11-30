@@ -30,14 +30,7 @@
 
     <template #end>
       <div class="flex items-center gap-2">
-        <AppButton
-          label="Login"
-          icon="pi pi-user"
-          variant="text"
-          severity="primary"
-          aria-label="Minha conta"
-          @click="$router.push('/usuario')"
-        />
+        <HeaderUsuario />
         <AppButton
           icon="pi pi-shopping-cart"
           variant="text"
@@ -59,6 +52,7 @@ import InputText from 'primevue/inputtext';
 import IconField from 'primevue/iconfield';
 import InputIcon from 'primevue/inputicon';
 import AppButton from './AppButton.vue';
+import HeaderUsuario from './HeaderUsuario.vue';
 
 import { useRouter } from 'vue-router';
 

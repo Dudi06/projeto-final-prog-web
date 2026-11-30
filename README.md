@@ -14,7 +14,7 @@ npm install
 Navigate to the `api/web_final` folder and run Spring Boot:
 
 ```bash
-cd api/web_final
+cd api/web-final
 ./mvnw spring-boot:run
 ```
 
@@ -24,6 +24,19 @@ Open another terminal and run Vue.js:
 ```bash
 npm run serve
 ```
+
+## FILTROS PARA O ADMINISTRADOR
+
+Para os filtros funcionarem é necessário que o senhor informe os seguintes tipos de cards na hora do cadastro:
+
+Monster -> cards de monstro
+Spell   -> cards de magia
+Trap    -> cards de armadilha
+Skill   -> cards de skill
+Token   -> cards de token
+
+A não utilização desses nomes no momento do cadastro impossibilida a busca por filtro: 
+veja em `services/produtos.js`
 
 ## :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 
